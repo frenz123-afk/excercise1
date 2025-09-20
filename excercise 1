@@ -1,0 +1,80 @@
+// //1
+
+//  var myName = "Frenz";
+// console.log(myName);  
+
+// //2
+
+// let myAge = "22";
+// console.log(myAge); 
+
+// //3
+
+// const pi = 3.14;
+// console.log(pi);
+
+// //4
+
+// let myAge = "23";  
+// let isStudent = Number(myAge) < 25 ? true : false;
+
+// console.log(isStudent); 
+
+// //5
+
+// var person = {
+//   name: "Frenz",
+//   age: "23",
+//   address: {
+//     street: "Buhangin",
+//     city: "Davao",
+//     country: "Philippines"
+//   },
+//   isStudent: true
+// };
+
+// console.log(person);
+// console.log(person.address.city);
+
+// //6
+
+// var colors = ["red", "blue", "green", "blue", "yellow"];
+// console.log(colors);
+
+// //7 Reverse and Transform 
+
+// var colors = ["red", "blue", "green", "blue", "yellow"];
+// var reversedColors = [];
+
+// for (let i = 0; i < colors.length; i++) {
+//   let word = colors[i];
+//   let reversedWord = "";
+
+  
+//   for (let j = word.length - 1; j >= 0; j--) {
+//     reversedWord += word[j];
+//   }
+
+  
+//   reversedColors.push(reversedWord.toUpperCase());
+// }
+
+// console.log(reversedColors);
+
+//8 Filtering and Counting
+
+// let numbers = [12, 45, 67, 23, 90, 32, 11, 9, 28];
+// let count = 0;
+// let filteredNumbers = [];
+
+// for (let num of numbers) {
+//   if (num > 20 && num % 2 === 0) {
+//     count++;
+//     filteredNumbers.push(num);
+//   }
+// }
+
+// console.log("Count:", count);              
+// console.log("Filtered numbers:", filteredNumbers);  
+
+
